@@ -53,7 +53,7 @@
     "shiki": "3.23.0",
     "tailwind-merge": "^3.5.0",
     "tailwindcss": "^4.2.4",
-    "@kemptonburton/modular-website": "https://github.com/kemptonburton/modular-website/archive/f32d98f559748713401c071a3e50cbf545072bde.tar.gz"
+    "@kemptonburton/modular-website": "https://github.com/kemptonburton/modular-website/archive/ccf648e767f89c2fdece918510cbc6cd17b7f41b.tar.gz"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.8",
