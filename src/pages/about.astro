@@ -1,0 +1,43 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import MarkdownContent from "../components/markdown/MarkdownContent.astro";
+import { Image } from "astro:assets";
+import { Content, frontmatter } from "../../resources/pages/about/index.md";
+import portraitPhoto from "../../resources/pages/about/images/kempton-colorado-2025.jpg";
+---
+
+<BaseLayout title="About" description={frontmatter.summary}>
+  <article class="page-shell portfolio-directory about-page">
+    <div class="about-introduction">
+      <header>
+        <p class="area-feature-label">About me</p>
+        <h1>{frontmatter.title}</h1>
+        <p class="about-summary">{frontmatter.summary}</p>
+        <div class="about-links">
+          <a class="area-feature-link" href="/areas/projects">Explore my projects <span aria-hidden="true">↗</span></a>
+          <a class="area-feature-link" href="https://www.linkedin.com/in/kempton-burton-4a764621a/">LinkedIn <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <MarkdownContent class="about-photo">
+        <figure class="markdown-figure">
+          <button type="button" data-image-zoom aria-label="Enlarge Kempton's Colorado backpacking photo">
+            <Image src={portraitPhoto} width={1440} widths={[480, 960, 1440]} sizes="(min-width: 800px) 560px, calc(100vw - 32px)" format="webp" alt="Kempton Burton backpacking above an alpine lake in Colorado" loading="eager" fetchpriority="high" />
+          </button>
+          <figcaption>Colorado, summer 2025.</figcaption>
+        </figure>
+      </MarkdownContent>
+    </div>
+    <MarkdownContent class="about-story"><Content /></MarkdownContent>
+  </article>
+</BaseLayout>
+
+<style>
+  .about-page { max-width: 68rem; }
+  .about-introduction { display: grid; align-items: center; gap: 2.5rem; margin-bottom: 4rem; }
+  .about-introduction h1 { font-family: var(--font-display); font-size: clamp(2.7rem, 5vw, 4.5rem); font-weight: 500; line-height: 1.1; letter-spacing: -.06em; }
+  .about-summary { margin-top: 1.5rem; max-width: 30rem; color: var(--muted-foreground); font-size: 1.05rem; line-height: 1.85; }
+  .about-links { display: flex; flex-wrap: wrap; gap: 0 1.75rem; }
+  .about-page :global(.about-photo figure) { margin: 0; }
+  .about-page :global(.about-story > :is(p, h2, h3)) { max-width: 46rem; margin-inline: auto; }
+  @media (min-width: 800px) { .about-introduction { grid-template-columns: .9fr 1.1fr; gap: 3.5rem; } }
+</style>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Abstract topographic landscape">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c2944"/><stop offset="1" stop-color="#d49846"/></linearGradient></defs>
+  <rect width="1200" height="720" fill="url(#sky)"/>
+  <g fill="none" stroke="#f5d79a" stroke-width="5" opacity=".64"><path d="M-30 575C180 365 315 710 530 470S850 650 1230 250"/><path d="M-30 625C180 415 315 760 530 520S850 700 1230 300"/><path d="M-30 525C180 315 315 660 530 420S850 600 1230 200"/><path d="M-30 475C180 265 315 610 530 370S850 550 1230 150"/></g>
+  <circle cx="948" cy="172" r="74" fill="#f8d18a" opacity=".9"/>
+  <path d="M0 650 260 390l175 170 190-255 290 345z" fill="#081a2b" opacity=".88"/>
+</svg>

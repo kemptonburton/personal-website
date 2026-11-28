@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-label="Alpine peaks at dawn">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#392b58"/><stop offset=".58" stop-color="#d27a67"/><stop offset="1" stop-color="#f2c48b"/></linearGradient></defs>
+  <rect width="1200" height="720" fill="url(#sky)"/>
+  <circle cx="874" cy="186" r="86" fill="#ffe4ac" opacity=".9"/>
+  <path d="M0 570 205 350l132 128 174-240 169 242 156-150 364 240z" fill="#425d70"/>
+  <path d="m245 570 182-203 86 83 119-162 139 196 138-126 291 212z" fill="#213b4e"/>
+  <path d="m427 367 86 83 119-162 49 69-49-42-51 69-68-60z" fill="#dce5dc" opacity=".86"/>
+  <path d="M0 590c210-42 330 41 524 8 205-35 373-117 676-3v125H0z" fill="#152a37"/>
+</svg>

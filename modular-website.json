@@ -1,0 +1,8 @@
+{
+  "overrides": [],
+  "features": {
+    "areas": true,
+    "docs": false,
+    "posts": true
+  }
+}
