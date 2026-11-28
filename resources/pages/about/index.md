@@ -9,11 +9,11 @@ My background brings together mechanical engineering at Texas A&M, industry expe
 
 At SRT, I've helped lead the development of data acquisition, real-time controls, and software infrastructure for integrated engine tests. That work supported the team's Gluon hybrid engine testing, including its first successful throttled hot fire. It has meant thinking through the whole system: sensors, wiring, operator interfaces, and the information a team needs during a test.
 
-I also build [DARTWIC](https://github.com/kemptonburton/dartwic-public), software for telemetry, scripting, plugins, and mission tooling. It's a place to put a lot of those interests into practice and develop tools that other people can use and extend.
+I also build [DARTWIC](https://dartwic.com), software for telemetry, scripting, plugins, and mission tooling. It's a place to put a lot of those interests into practice and develop tools that other people can use and extend.
 
 ![DARTWIC displaying a tank control schematic and live telemetry](_attachments/schematics.png)
 
-*[DARTWIC](https://github.com/kemptonburton/dartwic-public) — bringing system schematics, live data, and controls into one interface.*
+*[DARTWIC](https://dartwic.com) — bringing system schematics, live data, and controls into one interface.*
 
 ![The open DACS box showing its wiring, sensor connections, and control hardware](../../area-categories/projects/dacs-box/images/01-new-dacs-box.png)
 

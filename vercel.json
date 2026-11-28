@@ -1,5 +1,62 @@
 {
   "git": {
     "deploymentEnabled": false
-  }
+  },
+  "redirects": [
+    {
+      "source": "/areas/dartwic",
+      "destination": "https://dartwic.com",
+      "permanent": true
+    },
+    {
+      "source": "/areas/dartwic/:path*",
+      "destination": "https://dartwic.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/docs",
+      "destination": "https://dartwic.com/docs",
+      "permanent": true
+    },
+    {
+      "source": "/docs/dartwic",
+      "destination": "https://dartwic.com/docs/dartwic",
+      "permanent": true
+    },
+    {
+      "source": "/docs/dartwic/:path*",
+      "destination": "https://dartwic.com/docs/dartwic/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/releases",
+      "destination": "https://dartwic.com/releases",
+      "permanent": true
+    },
+    {
+      "source": "/releases/:path*",
+      "destination": "https://dartwic.com/releases/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/downloads",
+      "destination": "https://dartwic.com/downloads",
+      "permanent": true
+    },
+    {
+      "source": "/downloads/:path*",
+      "destination": "https://dartwic.com/downloads/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/posts/dartwic-capabilities",
+      "destination": "https://dartwic.com/posts/dartwic-capabilities",
+      "permanent": true
+    },
+    {
+      "source": "/posts/releasing-dartwic",
+      "destination": "https://dartwic.com/posts/releasing-dartwic",
+      "permanent": true
+    }
+  ]
 }
