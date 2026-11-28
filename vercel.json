@@ -2,6 +2,9 @@
   "git": {
     "deploymentEnabled": false
   },
+  "crons": [
+    { "path": "/api/backend/supabase-keepalive", "schedule": "0 12 * * *" }
+  ],
   "redirects": [
     {
       "source": "/areas/dartwic",

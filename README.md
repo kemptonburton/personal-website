@@ -36,6 +36,19 @@ and lockfile, and check all affected websites. Do not commit a local `file:` dep
 
 Project: `personal-website` in the `kempton-burton` team. Framework: Astro; build command:
 `npm run build`; output: `dist`; install: `npm ci`; development: `npm run dev`.
-Automatic deployments are held by `git.deploymentEnabled: false` in `vercel.json`
-and an ignored build command of `exit 0` in the Vercel project. No new site has
-been published by this migration. Enable publication only when requested.
+Production: https://kemptonburton.com. Deploy the reviewed `main` commit from this
+new public repository. Automatic Git deployments remain disabled by
+`git.deploymentEnabled: false`; a source push alone does not publish the website.
+Legacy DARTWIC pages redirect permanently to https://dartwic.com.
+
+### Account maintenance
+
+The existing daily database keepalive remains on this Vercel project at
+`/api/backend/supabase-keepalive` (`0 12 * * *`). This small server-only adapter is
+independent of the product website and preserves the existing protected Secret
+variables during the split. Vercel production provides `CRON_SECRET`,
+`SUPABASE_KEEPALIVE_SECRET`, and the HTTPS `SUPABASE_KEEPALIVE_URL` Config variable.
+Never put these credentials in Astro's public environment or commit environment
+files. Unauthenticated calls return 401; the endpoint reports success only after
+the configured upstream confirms its probe. Run `node --test test/keepalive.test.mjs`
+to check authentication and upstream handling without real credentials.
